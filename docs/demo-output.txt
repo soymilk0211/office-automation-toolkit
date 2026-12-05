@@ -1,0 +1,16 @@
+=== office-automation Offline Demo (100% Fictional Data) ===
+[1] Merge: combined 3 files (sales_north.xlsx, sales_central.xlsx, sales_south.csv) -> 8 rows
+[2] Clean & Validate: 8 -> 7 unique rows (duplicates removed=1, invalid_dates=1, invalid_phones=1, invalid_tax_ids=2)
+    - Issue flagged: 晨風工作室(虛構) | 2026/02/30 | 日期格式無效；電話格式無效；統編檢核失敗
+    - Issue flagged: 青林文創(虛構) | 2026-02-10 | 統編檢核失敗
+[3] Excel Report: generated sales_report.xlsx (sheets: 摘要總覽, 清理後明細, 異常資料; includes SUM formulas, conditional formatting, BarChart)
+    - 海灣物流(虛構): 2 txns, total=165,000.00 TWD
+    - 青林文創(虛構): 2 txns, total=109,000.00 TWD
+    - 星海貿易(虛構): 2 txns, total=49,000.00 TWD
+    - 晨風工作室(虛構): 1 txns, total=15,000.00 TWD
+[4] Template Split: generated 4 customer statements -> statement_星海貿易(虛構).xlsx, statement_晨風工作室(虛構).xlsx, statement_海灣物流(虛構).xlsx, statement_青林文創(虛構).xlsx
+[5] PDF Table Extraction: extracted 1 table(s), 3 rows from fictional_invoices.pdf -> pdf_tables.xlsx
+    - INV-2026-001 | 2026-01-05 | StarSea Trading (Fictional) | Amount=12,500
+    - INV-2026-002 | 2026-01-12 | GreenWood Studio (Fictional) | Amount=85,000
+    - INV-2026-003 | 2026-01-18 | Bay Logistics (Fictional) | Amount=120,000
+=== Demo complete (0 external network requests made) ===

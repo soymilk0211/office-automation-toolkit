@@ -1,0 +1,7 @@
+{
+  "date": ["交易日", "發票日期", "date"],
+  "customer": ["買方名稱", "客戶", "customer"],
+  "amount": ["含稅總額", "amount"],
+  "phone": ["手機號碼", "phone"],
+  "tax_id": ["買方統編", "tax_id"]
+}
